@@ -4,7 +4,7 @@ Analyzes password strength and estimates cracking time. Inspired by CompTIA Secu
 
 ## How to Run
 ```bash
-python password_analyzer.py
+python3 password_analyzer.py
 ```
 
 Technologies - Python
